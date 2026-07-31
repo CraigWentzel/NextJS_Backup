@@ -1,0 +1,1 @@
+self.__BUILD_MANIFEST = (function(a){return {"/":[a],"/about":[a],"/index":[a],"/projects":[a]}}("static\u002Fchunks\u002Fb629e3b57c09b04e24536c750eb84902d3b3ddc5.7d95b46e7f8947145785.js"));self.__BUILD_MANIFEST_CB && self.__BUILD_MANIFEST_CB()

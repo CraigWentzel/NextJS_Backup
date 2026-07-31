@@ -1,0 +1,24 @@
+{
+  "name": "devportfolio",
+  "version": "1.0.0",
+  "description": "Craig Wentzel Developer Portfolio",
+  "main": "app.js",
+  "scripts": {
+    "dev": "next",
+    "build": "next build",
+    "now-build": "next build",
+    "start": "next start",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Craig Wentzel",
+  "license": "ISC",
+  "dependencies": {
+    "bootstrap": "^4.5.0",
+    "bootstrap-imageupload-src": "^1.2.0",
+    "next": "^9.4.4",
+    "react": "^16.13.1",
+    "react-bootstrap": "^1.0.1",
+    "react-dom": "^16.13.1",
+    "serve-static": "^1.14.1"
+  }
+}
